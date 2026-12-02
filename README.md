@@ -52,7 +52,7 @@ Press <kbd>Return</kbd> on an empty line inside a monostyled block to leave it.
 Press <kbd>/</kbd> at the start of a line to pick a style: title, headings, checklists, bulleted · dashed · numbered lists, monostyled block, quote, table, divider — and your own templates. Type to filter, <kbd>Return</kbd> to apply.
 
 ### 🔍 Search that actually finds your note
-<kbd>⌘S</kbd> in Notes, <kbd>⌥⌘S</kbd> from anywhere. Shows only notes that contain **every** word you typed, with the matching line, ranks title matches first and understands Korean initial consonants (ㅎㄱ → 한글). Instant even with thousands of notes.
+<kbd>⌘S</kbd> in Notes, <kbd>⌥⌘M</kbd> from anywhere. Shows only notes that contain **every** word you typed, with the matching line, ranks title matches first and understands Korean initial consonants (ㅎㄱ → 한글). Instant even with thousands of notes.
 
 ### 🔗 Backlinks
 <kbd>⌘R</kbd> lists every note that links to the one you're reading.
