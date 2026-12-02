@@ -22,7 +22,7 @@ Your notes stay in Apple Notes — mdNotes never copies them anywhere.
 Download the latest `.dmg` from [Releases](https://github.com/sudosoo/mdnotes/releases), open it and drag **mdNotes** to Applications.
 The app is signed with Developer ID and notarized by Apple.
 
-Homebrew (coming with the first release):
+Or with Homebrew:
 
 ```sh
 brew install --cask sudosoo/tap/mdnotes
