@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mdnote.veryveryhotdog.com"><img src="assets/icon.png" width="128" alt="mdNotes 아이콘"></a>
+  <a href="https://mdnotes.veryveryhotdog.com"><img src="assets/icon.png" width="128" alt="mdNotes 아이콘"></a>
 </p>
 
 <h1 align="center">mdNotes</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mdnote.veryveryhotdog.com"><b>🌐 mdnote.veryveryhotdog.com</b></a>
+  <a href="https://mdnotes.veryveryhotdog.com"><b>🌐 mdnotes.veryveryhotdog.com</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/sudosoo/mdnotes/releases/latest"><b>⬇︎ 다운로드</b></a>
   &nbsp;·&nbsp;
