@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>mdNotes</title>
+        <item>
+            <title>0.2</title>
+            <pubDate>Wed, 02 Dec 2026 15:08:35 +0900</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>mdNotes 0.2</h2>
+<ul>
+<li>Update alerts — with your permission, mdNotes tells you about new versions and installs them in one click.</li>
+<li>Search from any app is now ⌥⌘M (⌘S inside Notes is unchanged).</li>
+<li>Backlinks (⌘R): type to search within the notes that link to the current note.</li>
+<li>Pasting from Notes into the template editor keeps lists, checklists and headings as Markdown.</li>
+<li>The shortcut guide now covers search, backlinks, the format bar and templates.</li>
+<li>Fixed editing a second template in the template manager.</li>
+</ul>
+<ul>
+<li>업데이트 알림 — 허락하면 새 버전을 알려 주고, 한 번 눌러 설치합니다.</li>
+<li>다른 앱에서 여는 메모 검색 단축키가 ⌥⌘M으로 바뀌었습니다(메모 앱 안에서는 그대로 ⌘S).</li>
+<li>백링크(⌘R) 창에서 글자를 입력하면 그 백링크 안에서 찾습니다.</li>
+<li>메모 앱에서 복사해 템플릿 편집기에 붙여넣으면 목록·체크리스트·제목이 마크다운으로 들어갑니다.</li>
+<li>단축키 설명서에 검색, 백링크, 서식 바, 템플릿을 추가했습니다.</li>
+<li>템플릿 관리에서 두 번째 템플릿이 편집되지 않던 문제를 고쳤습니다.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/sudosoo/mdnotes/releases/download/v0.2/mdNotes-0.2.dmg" length="2864837" type="application/octet-stream" sparkle:edSignature="oA1yBVzzHqiigpUxYA/LTD+0boGGN1psXTPu4uxBOwvP2Dhp60trlc24jwhscoEVgX9eCU6bV7ZOLE8AW2uSDw=="/>
+        </item>
+    </channel>
+</rss>

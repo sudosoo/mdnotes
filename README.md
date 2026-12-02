@@ -63,8 +63,8 @@ Select text and a floating bar appears: bold, italic, underline, strikethrough, 
 ### 📋 Templates
 Save any note (or part of it) as a template and insert it from the menu bar or the `/` menu. Placeholders `{{date}}`, `{{time}}`, `{{weekday}}` and `{{datetime}}` are filled in when you insert. Copy from Notes and paste into the template editor — lists, checklists and headings come along as Markdown.
 
-### ⬆︎ Automatic updates
-mdNotes checks for new versions and installs them for you. Updates are signed and verified before they're installed.
+### ⬆︎ Update alerts
+With your permission, mdNotes checks for new versions and lets you install them in one click.
 
 ## ⬇︎ Install
 
