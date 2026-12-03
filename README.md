@@ -46,25 +46,28 @@ Type a marker at the start of a line, then <kbd>Space</kbd>. It becomes real Not
 | `--- ` | Divider | | | |
 
 Works with the Korean input source too — `₩₩₩` is read as ```` ``` ````.
-Press <kbd>Return</kbd> on an empty line inside a monostyled block to leave it.
+Press <kbd>Return</kbd> on an empty line inside a monostyled block to leave it (or <kbd>Delete</kbd> to clear that line's style). <kbd>Shift</kbd>+<kbd>Space</kbd> never triggers a line style.
 
 ### `/` commands
-Press <kbd>/</kbd> at the start of a line to pick a style: title, headings, checklists, bulleted · dashed · numbered lists, monostyled block, quote, table, divider — and your own templates. Type to filter, <kbd>Return</kbd> to apply.
+Press <kbd>/</kbd> at the start of a line to pick a style: title, headings, body, checklists, bulleted · dashed · numbered lists, monostyled block, quote, table, divider — and your own templates. Type to narrow the list (`/h2`, `/todo`, Korean names like `/체크` work too), <kbd>Return</kbd> or <kbd>Tab</kbd> to apply.
 
 ### 🔍 Search that actually finds your note
-<kbd>⌘S</kbd> in Notes, <kbd>⌥⌘M</kbd> from anywhere. Shows only notes that contain **every** word you typed, with the matching line, ranks title matches first and understands Korean initial consonants (ㅎㄱ → 한글). Instant even with thousands of notes.
+<kbd>⌘S</kbd> in Notes, <kbd>⌥⌘M</kbd> from anywhere. Shows only notes that contain **every** word you typed, with the matching line, ranks title matches first and understands Korean initial consonants (ㅎㄱ → 한글). An empty search shows your recent notes. Instant even with thousands of notes.
 
 ### 🔗 Backlinks
-<kbd>⌘R</kbd> lists every note that links to the one you're reading.
+<kbd>⌘R</kbd> lists every note that links to the one you're reading, with the link text. Type to search within the backlinks.
 
 ### 🎨 Format bar
 Select text and a floating bar appears: bold, italic, underline, strikethrough, highlight with color picker (purple, pink, orange, mint, blue), bigger / smaller, link, checklist and monostyled.
 
 ### 📋 Templates
-Save any note (or part of it) as a template and insert it from the menu bar or the `/` menu. Placeholders `{{date}}`, `{{time}}`, `{{weekday}}` and `{{datetime}}` are filled in when you insert. Copy from Notes and paste into the template editor — lists, checklists and headings come along as Markdown.
+Save any note (or part of it) as a template and insert it from the menu bar or the `/` menu. Edit, add or delete templates in Markdown from **Templates…** in the menu bar. Placeholders `{{date}}`, `{{time}}`, `{{weekday}}` and `{{datetime}}` are filled in when you insert. Copy from Notes and paste into the template editor — lists, checklists and headings come along as Markdown.
 
 ### ⬆︎ Update alerts
 With your permission, mdNotes checks for new versions and lets you install them in one click.
+
+### 🧭 Menu bar
+Turn mdNotes on or off, open the **Shortcut Guide** for every shortcut in one window, and switch the app between English and 한국어.
 
 ## ⬇︎ Install
 
