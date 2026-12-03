@@ -89,7 +89,7 @@ Requires **macOS 14 Sonoma** or later. The app is signed with Developer ID and n
 | Automation → Notes | Read note titles and text for search, open the note you pick | Asked on first search |
 | Full Disk Access | Read links between notes for backlinks (read-only) | Only for backlinks |
 
-mdNotes only reacts while Notes is in front and leaves other apps alone.
+mdNotes only reacts while Notes is in front — except ⌥⌘M, which opens search from any app — and leaves other apps alone.
 
 ## 🔒 Privacy
 
