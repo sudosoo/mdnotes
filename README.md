@@ -29,6 +29,8 @@
 mdNotes is a small menu bar app for Mac. It adds the writing tools Apple Notes is missing and gets out of the way.
 Your notes stay in Apple Notes and iCloud — mdNotes never copies them anywhere or sends them to a server.
 
+See every feature in action at **[mdnotes.veryveryhotdog.com](https://mdnotes.veryveryhotdog.com)**.
+
 ## ✨ Features
 
 ### Markdown shortcuts
@@ -71,7 +73,7 @@ Turn mdNotes on or off, open the **Shortcut Guide** for every shortcut in one wi
 
 ## ⬇︎ Install
 
-**Download** — get the latest `.dmg` from [Releases](https://github.com/sudosoo/mdnotes/releases/latest), open it and drag **mdNotes** to Applications.
+**Download** — get the latest `.dmg` from the [website](https://mdnotes.veryveryhotdog.com) or [Releases](https://github.com/sudosoo/mdnotes/releases/latest), open it and drag **mdNotes** to Applications.
 
 **Homebrew**
 

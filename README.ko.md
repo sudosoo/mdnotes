@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mdnotes.veryveryhotdog.com"><img src="assets/icon.png" width="128" alt="mdNotes 아이콘"></a>
+  <a href="https://mdnotes.veryveryhotdog.com/ko"><img src="assets/icon.png" width="128" alt="mdNotes 아이콘"></a>
 </p>
 
 <h1 align="center">mdNotes</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mdnotes.veryveryhotdog.com"><b>🌐 mdnotes.veryveryhotdog.com</b></a>
+  <a href="https://mdnotes.veryveryhotdog.com/ko"><b>🌐 mdnotes.veryveryhotdog.com</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/sudosoo/mdnotes/releases/latest"><b>⬇︎ 다운로드</b></a>
   &nbsp;·&nbsp;
@@ -28,6 +28,8 @@
 
 mdNotes는 Mac 메뉴 막대에 사는 작은 앱입니다. 메모 앱에 없던 쓰기 도구를 더하고, 나머지는 건드리지 않습니다.
 메모는 메모 앱과 iCloud에 그대로 있고, mdNotes는 메모를 다른 곳에 옮기거나 서버로 보내지 않습니다.
+
+모든 기능이 실제로 동작하는 모습은 [웹사이트(mdnotes.veryveryhotdog.com)](https://mdnotes.veryveryhotdog.com/ko)에서 볼 수 있습니다.
 
 ## ✨ 기능
 
@@ -61,7 +63,7 @@ mdNotes는 Mac 메뉴 막대에 사는 작은 앱입니다. 메모 앱에 없던
 글을 선택하면 서식 바가 뜹니다. 굵게, 기울임, 밑줄, 취소선, 하이라이트(보라·분홍·주황·민트·파랑 중 선택), 크게·작게, 링크, 체크리스트, 고정폭.
 
 ### 📋 템플릿
-메모(또는 선택한 부분)를 템플릿으로 저장하고, 메뉴 막대나 `/` 메뉴에서 넣습니다. 메뉴 막대의 **템플릿 관리…**에서 마크다운으로 고치고, 추가하고, 지울 수 있습니다. `{{date}}` `{{time}}` `{{weekday}}` `{{datetime}}`은 넣는 순간의 날짜·시간으로 바뀝니다. 메모 앱에서 복사해 템플릿 편집기에 붙여넣으면 목록·체크리스트·제목이 마크다운으로 들어옵니다.
+메모(또는 선택한 부분)를 템플릿으로 저장하고, 메뉴 막대나 `/` 메뉴에서 넣습니다. 메뉴 막대의 **템플릿 관리…** 메뉴에서 마크다운으로 고치고, 추가하고, 지울 수 있습니다. `{{date}}` `{{time}}` `{{weekday}}` `{{datetime}}`은 넣는 순간의 날짜·시간으로 바뀝니다. 메모 앱에서 복사해 템플릿 편집기에 붙여넣으면 목록·체크리스트·제목이 마크다운으로 들어옵니다.
 
 ### ⬆︎ 업데이트 알림
 허락하면 새 버전을 확인해 알려 주고, 한 번 눌러 설치할 수 있습니다.
@@ -71,7 +73,7 @@ mdNotes를 켜고 끄고, **단축키 설명서**에서 모든 단축키를 한 
 
 ## ⬇︎ 설치
 
-**다운로드** — [Releases](https://github.com/sudosoo/mdnotes/releases/latest)에서 최신 `.dmg`를 받아 열고, **mdNotes**를 응용 프로그램 폴더로 끌어다 놓으세요.
+**다운로드** — [웹사이트](https://mdnotes.veryveryhotdog.com/ko)나 [Releases](https://github.com/sudosoo/mdnotes/releases/latest)에서 최신 `.dmg`를 받아 열고, **mdNotes**를 응용 프로그램 폴더로 끌어다 놓으세요.
 
 **Homebrew**
 
