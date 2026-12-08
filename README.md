@@ -48,7 +48,7 @@ Type a marker at the start of a line, then <kbd>Space</kbd>. It becomes real Not
 | `--- ` | Divider | | | |
 
 Works with the Korean input source too — `₩₩₩` is read as ```` ``` ````.
-Press <kbd>Return</kbd> on an empty line inside a monostyled block to leave it (or <kbd>Delete</kbd> to clear that line's style). <kbd>Shift</kbd>+<kbd>Space</kbd> never triggers a line style.
+Press <kbd>Return</kbd> on an empty line inside a monostyled block to leave it (or <kbd>Delete</kbd> to clear that line's style). On an empty list or checklist item, <kbd>Return</kbd> leaves the list — or, in a nested list, moves up one level. <kbd>Shift</kbd>+<kbd>Space</kbd> never triggers a line style.
 
 ### `/` commands
 Press <kbd>/</kbd> at the start of a line to pick a style: title, headings, body, checklists, bulleted · dashed · numbered lists, monostyled block, quote, table, divider — and your own templates. Type to narrow the list (`/h2`, `/todo`, Korean names like `/체크` work too), <kbd>Return</kbd> or <kbd>Tab</kbd> to apply.

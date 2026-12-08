@@ -3,6 +3,25 @@
     <channel>
         <title>mdNotes</title>
         <item>
+            <title>0.3</title>
+            <pubDate>Tue, 08 Dec 2026 16:44:54 +0900</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>mdNotes 0.3</h2>
+<ul>
+<li>Leave a list with Return — on an empty list or checklist item, Return turns the line back into body text.</li>
+<li>In a nested list, Return on an empty item moves it up one level, like Notes does.</li>
+</ul>
+<ul>
+<li>엔터로 목록 빠져나오기 — 목록·체크리스트의 빈 항목에서 엔터를 누르면 그 줄이 본문으로 돌아갑니다.</li>
+<li>하위 목록의 빈 항목에서 엔터를 누르면 메모 앱처럼 한 단계 바깥 목록으로 나옵니다.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/sudosoo/mdnotes/releases/download/v0.3/mdNotes-0.3.dmg" length="2866211" type="application/octet-stream" sparkle:edSignature="WmZJlG1zP9/5BB3YXl2um+GonBOvLn5qcvpqGgB69dhPzekxNQ0/WAOVocddctYoyF3DOoS0f87jUsbDqsgvBg=="/>
+        </item>
+        <item>
             <title>0.2</title>
             <pubDate>Wed, 02 Dec 2026 15:08:35 +0900</pubDate>
             <sparkle:version>2</sparkle:version>
